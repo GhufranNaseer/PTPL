@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>PTPL — Spark Loops Preview</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{
+    min-height:100vh;
+    background:radial-gradient(circle at 50% 0%,#1a1a1f 0%,#09090b 65%,#000 100%);
+    color:#f4f4f5;
+    font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+    padding:32px 20px;
+  }
+  header{text-align:center;margin-bottom:36px}
+  h1{font-size:clamp(28px,5vw,42px);font-weight:700;letter-spacing:-0.02em;margin-bottom:8px}
+  p.sub{color:#a1a1aa;font-size:15px}
+  .grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+    gap:20px;
+    width:100%;
+    max-width:860px;
+  }
+  a.card{
+    display:flex;
+    flex-direction:column;
+    gap:12px;
+    padding:28px 24px;
+    border-radius:16px;
+    text-decoration:none;
+    color:inherit;
+    background:rgba(255,255,255,0.03);
+    border:1px solid rgba(255,255,255,0.1);
+    transition:transform .2s ease,border-color .2s ease,background .2s ease;
+  }
+  a.card:hover{
+    transform:translateY(-4px);
+    background:rgba(255,255,255,0.06);
+  }
+  a.card.platinum:hover{border-color:#e4e4e7}
+  a.card.gold:hover{border-color:#f5c542}
+  a.card.silver:hover{border-color:#a1a1aa}
+  .dot{width:40px;height:40px;border-radius:50%}
+  .platinum .dot{background:radial-gradient(circle at 30% 30%,#fff,#cbd5e1 60%,#475569)}
+  .gold .dot{background:radial-gradient(circle at 30% 30%,#fef08a,#eab308 60%,#713f12)}
+  .silver .dot{background:radial-gradient(circle at 30% 30%,#f4f4f5,#9ca3af 60%,#374151)}
+  .title{font-size:22px;font-weight:600}
+  .desc{font-size:13px;color:#a1a1aa}
+  .cta{margin-top:auto;font-size:13px;font-weight:500;color:#e4e4e7}
+  footer{
+    margin-top:40px;
+    text-align:center;
+    font-size:12px;
+    color:#71717a;
+    line-height:1.7;
+  }
+  kbd{
+    background:rgba(255,255,255,0.08);
+    border:1px solid rgba(255,255,255,0.15);
+    border-radius:4px;
+    padding:1px 6px;
+    font-family:Consolas,Menlo,monospace;
+    font-size:11px;
+    color:#d4d4d8;
+  }
+</style>
+</head>
+<body>
+  <header>
+    <h1>PTPL Spark Loops</h1>
+    <p class="sub">Select a version to launch the fullscreen live preview</p>
+  </header>
+  <main class="grid">
+    <a class="card platinum" href="./platinum.html">
+      <div class="dot"></div>
+      <div class="title">Platinum</div>
+      <div class="desc">Spark Loop — Clean HD Build</div>
+      <div class="cta">Open Live Preview &rarr;</div>
+    </a>
+    <a class="card gold" href="./gold.html">
+      <div class="dot"></div>
+      <div class="title">Gold</div>
+      <div class="desc">Spark Loop — Clean HD Build</div>
+      <div class="cta">Open Live Preview &rarr;</div>
+    </a>
+    <a class="card silver" href="./silver.html">
+      <div class="dot"></div>
+      <div class="title">Silver</div>
+      <div class="desc">Spark Loop — Clean HD Build</div>
+      <div class="cta">Open Live Preview &rarr;</div>
+    </a>
+  </main>
+  <footer>
+    Shortcuts inside preview: <kbd>F</kbd> or double-click = Fullscreen &nbsp;&middot;&nbsp;
+    <kbd>D</kbd> = FPS HUD &nbsp;&middot;&nbsp;
+    <kbd>G</kbd> = Film Grain
+  </footer>
+</body>
+</html>
